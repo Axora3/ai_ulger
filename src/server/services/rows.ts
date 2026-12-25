@@ -1,0 +1,103 @@
+export type OrderRow = {
+  id: string;
+  order_number: string;
+  user_id: string;
+  type: "SINGLE_MOVIE" | "PREMIUM";
+  plan_id: string | null;
+  movie_id: string | null;
+  status: string;
+  amount_mnt: number;
+  discount_mnt: number;
+  total_mnt: number;
+  currency: string;
+  transaction_code: string;
+  purpose: "SELF" | "GIFT";
+  duration_days: number;
+  price_snapshot: Record<string, unknown>;
+  bank_snapshot: Record<string, unknown>;
+  coupon_id: string | null;
+  coupon_code: string | null;
+  idempotency_key: string | null;
+  created_at: string;
+  updated_at: string;
+  submitted_at: string | null;
+  expires_at: string;
+  approved_at: string | null;
+  rejected_at: string | null;
+  cancelled_at: string | null;
+  refund_requested_at: string | null;
+  refunded_at: string | null;
+};
+
+export type EntitlementRow = {
+  id: string;
+  user_id: string;
+  type: "MOVIE" | "PREMIUM";
+  movie_id: string | null;
+  order_id: string;
+  starts_at: string;
+  expires_at: string;
+  revoked_at: string | null;
+  revoke_reason: string | null;
+  created_at: string;
+  updated_at: string;
+};
+
+export type MovieRow = {
+  id: string;
+  slug: string;
+  title: string;
+  original_title: string | null;
+  description: string;
+  type: "MOVIE" | "SERIES";
+  release_date: string | null;
+  production_year: number | null;
+  original_language: string;
+  age_rating: string;
+  duration_seconds: number | null;
+  poster_url: string | null;
+  backdrop_url: string | null;
+  trailer_url: string | null;
+  status: string;
+  access_type: "FREE" | "PAID";
+  price_mnt: number;
+  premium_included: boolean;
+  is_coming_soon: boolean;
+  coming_soon_at: string | null;
+  is_featured: boolean;
+  hero_tagline: string | null;
+  intro_start_seconds: number | null;
+  intro_end_seconds: number | null;
+  created_at: string;
+  updated_at: string;
+  published_at: string | null;
+  deleted_at: string | null;
+};
+
+export type EpisodeRow = {
+  id: string;
+  movie_id: string;
+  season_id: string;
+  episode_number: number;
+  title: string;
+  description: string;
+  duration_seconds: number | null;
+  video_asset_id: string | null;
+  is_free: boolean;
+  intro_start_seconds: number | null;
+  intro_end_seconds: number | null;
+  status: string;
+  season_number?: number;
+};
+
+export type PlanWithPrice = {
+  plan_id: string;
+  code: "SINGLE_MOVIE" | "PREMIUM";
+  name: string;
+  description: string | null;
+  is_active: boolean;
+  is_visible: boolean;
+  price_id: string;
+  price_mnt: number;
+  duration_days: number;
+};

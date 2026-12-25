@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#2a0709"/><stop offset="0.55" stop-color="#7a0c14"/><stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.68" cy="0.32" r="0.6">
+      <stop offset="0" stop-color="#e50914" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#e50914" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#e50914" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="soft" cx="0.2" cy="0.75" r="0.55">
+      <stop offset="0" stop-color="#ffd9c2" stop-opacity="0.35"/><stop offset="1" stop-color="#ffd9c2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.88"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.11"/></feComponentTransfer>
+    </filter>
+    <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+<rect width="800" height="1200" fill="url(#bg)"/>
+<rect width="800" height="1200" fill="url(#glow)"/>
+<rect width="800" height="1200" fill="url(#soft)"/>
+<line x1="400" y1="696" x2="1839.915212056922" y2="711.6263267298901" stroke="#e50914" stroke-width="7.4" opacity="0.24"/><line x1="400" y1="696" x2="1758.9819171306979" y2="1172.2017943180947" stroke="#e50914" stroke-width="4.7" opacity="0.27"/><line x1="400" y1="696" x2="1573.4887732718423" y2="1530.5801932738082" stroke="#e50914" stroke-width="8.7" opacity="0.17"/><line x1="400" y1="696" x2="1336.2195195695003" y2="1790.117457669447" stroke="#e50914" stroke-width="4.7" opacity="0.29"/><line x1="400" y1="696" x2="956.9049903821447" y2="2023.9521195010998" stroke="#e50914" stroke-width="8.1" opacity="0.22"/><line x1="400" y1="696" x2="592.3849993069471" y2="2123.090751158337" stroke="#e50914" stroke-width="2.4" opacity="0.21"/><line x1="400" y1="696" x2="191.71496989989313" y2="2120.856956412186" stroke="#e50914" stroke-width="3.4" opacity="0.29"/><line x1="400" y1="696" x2="-226.47833424535634" y2="1992.5820053977163" stroke="#e50914" stroke-width="2.4" opacity="0.26"/><line x1="400" y1="696" x2="-546.6730199070822" y2="1781.0853392153103" stroke="#e50914" stroke-width="6.1" opacity="0.13"/><line x1="400" y1="696" x2="-837.8022718695429" y2="1431.8298279864703" stroke="#e50914" stroke-width="8.0" opacity="0.22"/><line x1="400" y1="696" x2="-1003.4134631137422" y2="1018.5378296434278" stroke="#e50914" stroke-width="8.4" opacity="0.26"/><line x1="400" y1="696" x2="-1039.9785182411797" y2="688.1344419183058" stroke="#e50914" stroke-width="3.1" opacity="0.15"/><line x1="400" y1="696" x2="-963.7553512188015" y2="233.64586946574894" stroke="#e50914" stroke-width="2.0" opacity="0.26"/><line x1="400" y1="696" x2="-803.7093498834488" y2="-94.36940793730423" stroke="#e50914" stroke-width="3.2" opacity="0.13"/><line x1="400" y1="696" x2="-456.90950879594834" y2="-461.2839296106579" stroke="#e50914" stroke-width="5.0" opacity="0.15"/><line x1="400" y1="696" x2="-116.44517413515246" y2="-648.2039957210782" stroke="#e50914" stroke-width="4.4" opacity="0.29"/><line x1="400" y1="696" x2="219.64846378701304" y2="-732.6613746390765" stroke="#e50914" stroke-width="5.3" opacity="0.32"/><line x1="400" y1="696" x2="621.3655632967597" y2="-726.8834412510071" stroke="#e50914" stroke-width="3.9" opacity="0.25"/><line x1="400" y1="696" x2="1095.9026250485304" y2="-564.6821710687293" stroke="#e50914" stroke-width="5.1" opacity="0.20"/><line x1="400" y1="696" x2="1407.5684180651087" y2="-332.788551121062" stroke="#e50914" stroke-width="2.8" opacity="0.30"/><line x1="400" y1="696" x2="1648.9254671378321" y2="-20.788098069818602" stroke="#e50914" stroke-width="6.0" opacity="0.22"/><line x1="400" y1="696" x2="1806.7024335350916" y2="388.1229734350886" stroke="#e50914" stroke-width="4.6" opacity="0.17"/><circle cx="400" cy="696" r="345.6" fill="#e50914" opacity="0.25" filter="url(#blur)"/><circle cx="400" cy="696" r="192" fill="#e50914"/><rect x="0" y="912" width="800" height="288" fill="#070506"/><rect x="269" y="764" width="50" height="172" fill="#0b0708"/><rect x="74" y="867" width="81" height="69" fill="#0b0708"/><rect x="100" y="748" width="90" height="188" fill="#0b0708"/><rect x="475" y="840" width="82" height="96" fill="#0b0708"/><rect x="553" y="754" width="79" height="182" fill="#0b0708"/><rect x="152" y="718" width="93" height="218" fill="#0b0708"/><rect x="504" y="769" width="93" height="167" fill="#0b0708"/><rect x="156" y="821" width="76" height="115" fill="#0b0708"/><rect x="135" y="783" width="72" height="153" fill="#0b0708"/>
+<rect width="800" height="1200" fill="url(#fade)"/>
+<rect width="800" height="1200" filter="url(#grain)" opacity="0.7" style="mix-blend-mode:overlay"/>
+
+    <text x="52" y="76" font-family="Manrope, Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="7" fill="#ffffff" opacity="0.92">AI ҮЛГЭР</text>
+    <text font-family="Manrope, Inter, 'Segoe UI', Arial, sans-serif" font-size="76" font-weight="800" fill="#ffffff" letter-spacing="-1"><tspan x="52" y="1024">Галын</tspan><tspan x="52" y="1108">давалгаа</tspan></text>
+    <rect x="52" y="938" width="64" height="5" fill="#e50914"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#2a0709"/><stop offset="0.55" stop-color="#7a0c14"/><stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.36" r="0.6">
+      <stop offset="0" stop-color="#e50914" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#e50914" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#e50914" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="soft" cx="0.2" cy="0.75" r="0.55">
+      <stop offset="0" stop-color="#ffd9c2" stop-opacity="0.35"/><stop offset="1" stop-color="#ffd9c2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.88"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.11"/></feComponentTransfer>
+    </filter>
+    <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<rect width="1600" height="900" fill="url(#soft)"/>
+<g opacity="0.5"><line x1="0" y1="450" x2="-1280" y2="900" stroke="#ffd9c2" stroke-width="1"/><line x1="133.33333333333331" y1="450" x2="-933.3333333333335" y2="900" stroke="#ffd9c2" stroke-width="1"/><line x1="266.66666666666663" y1="450" x2="-586.6666666666667" y2="900" stroke="#ffd9c2" stroke-width="1"/><line x1="400" y1="450" x2="-240" y2="900" stroke="#ffd9c2" stroke-width="1"/><line x1="533.3333333333333" y1="450" x2="106.6666666666664" y2="900" stroke="#ffd9c2" stroke-width="1"/><line x1="666.6666666666667" y1="450" x2="453.33333333333354" y2="900" stroke="#ffd9c2" stroke-width="1"/><line x1="800" y1="450" x2="800" y2="900" stroke="#ffd9c2" stroke-width="1"/><line x1="933.3333333333334" y1="450" x2="1146.6666666666667" y2="900" stroke="#ffd9c2" stroke-width="1"/><line x1="1066.6666666666665" y1="450" x2="1493.333333333333" y2="900" stroke="#ffd9c2" stroke-width="1"/><line x1="1200" y1="450" x2="1840" y2="900" stroke="#ffd9c2" stroke-width="1"/><line x1="1333.3333333333335" y1="450" x2="2186.666666666667" y2="900" stroke="#ffd9c2" stroke-width="1"/><line x1="1466.6666666666665" y1="450" x2="2533.333333333333" y2="900" stroke="#ffd9c2" stroke-width="1"/><line x1="1600" y1="450" x2="2880" y2="900" stroke="#ffd9c2" stroke-width="1"/><line x1="0" y1="450" x2="1600" y2="450" stroke="#ffd9c2" stroke-width="1"/><line x1="0" y1="455.55555555555554" x2="1600" y2="455.55555555555554" stroke="#ffd9c2" stroke-width="1"/><line x1="0" y1="472.22222222222223" x2="1600" y2="472.22222222222223" stroke="#ffd9c2" stroke-width="1"/><line x1="0" y1="500" x2="1600" y2="500" stroke="#ffd9c2" stroke-width="1"/><line x1="0" y1="538.8888888888889" x2="1600" y2="538.8888888888889" stroke="#ffd9c2" stroke-width="1"/><line x1="0" y1="588.8888888888889" x2="1600" y2="588.8888888888889" stroke="#ffd9c2" stroke-width="1"/><line x1="0" y1="650" x2="1600" y2="650" stroke="#ffd9c2" stroke-width="1"/><line x1="0" y1="722.2222222222222" x2="1600" y2="722.2222222222222" stroke="#ffd9c2" stroke-width="1"/><line x1="0" y1="805.5555555555555" x2="1600" y2="805.5555555555555" stroke="#ffd9c2" stroke-width="1"/></g><circle cx="800" cy="450" r="153" fill="#e50914" opacity="0.3" filter="url(#blur)"/><circle cx="800" cy="450" r="99" fill="none" stroke="#e50914" stroke-width="3"/><circle cx="800" cy="450" r="45" fill="#e50914"/><rect x="128" y="108" width="80" height="198" fill="#0a0a0f" opacity="0.9"/><rect x="432" y="153" width="80" height="198" fill="#0a0a0f" opacity="0.9"/><rect x="736" y="108" width="80" height="198" fill="#0a0a0f" opacity="0.9"/><rect x="1040" y="153" width="80" height="198" fill="#0a0a0f" opacity="0.9"/><rect x="1344" y="108" width="80" height="198" fill="#0a0a0f" opacity="0.9"/>
+<rect width="1600" height="900" fill="url(#fade)"/>
+<rect width="1600" height="900" filter="url(#grain)" opacity="0.55" style="mix-blend-mode:overlay"/>
+</svg>

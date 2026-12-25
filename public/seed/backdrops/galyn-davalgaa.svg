@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#2a0709"/><stop offset="0.55" stop-color="#7a0c14"/><stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.36" r="0.6">
+      <stop offset="0" stop-color="#e50914" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#e50914" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#e50914" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="soft" cx="0.2" cy="0.75" r="0.55">
+      <stop offset="0" stop-color="#ffd9c2" stop-opacity="0.35"/><stop offset="1" stop-color="#ffd9c2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.88"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.11"/></feComponentTransfer>
+    </filter>
+    <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<rect width="1600" height="900" fill="url(#soft)"/>
+<line x1="800" y1="522" x2="2718.8902761318163" y2="587.26950410997" stroke="#e50914" stroke-width="4.6" opacity="0.28"/><line x1="800" y1="522" x2="2602.2275691861564" y2="1184.099530935763" stroke="#e50914" stroke-width="5.6" opacity="0.18"/><line x1="800" y1="522" x2="2380.761122319685" y2="1611.7679909790936" stroke="#e50914" stroke-width="5.0" opacity="0.14"/><line x1="800" y1="522" x2="1960.8121434159773" y2="2051.351224440614" stroke="#e50914" stroke-width="5.9" opacity="0.32"/><line x1="800" y1="522" x2="1560.2288603015863" y2="2285.0802817695376" stroke="#e50914" stroke-width="4.2" opacity="0.13"/><line x1="800" y1="522" x2="950.0833120438474" y2="2436.1251263817494" stroke="#e50914" stroke-width="3.9" opacity="0.21"/><line x1="800" y1="522" x2="482.09778906053924" y2="2415.4989264004885" stroke="#e50914" stroke-width="6.9" opacity="0.33"/><line x1="800" y1="522" x2="-124.71370212287161" y2="2204.6480823708243" stroke="#e50914" stroke-width="4.4" opacity="0.14"/><line x1="800" y1="522" x2="-485.6831959422666" y2="1947.979915591969" stroke="#e50914" stroke-width="4.8" opacity="0.24"/><line x1="800" y1="522" x2="-859.9577199284513" y2="1486.852511034685" stroke="#e50914" stroke-width="7.7" opacity="0.26"/><line x1="800" y1="522" x2="-1046.0146466230838" y2="1049.8540749611116" stroke="#e50914" stroke-width="7.2" opacity="0.17"/><line x1="800" y1="522" x2="-1114.2919842576434" y2="374.06015071342676" stroke="#e50914" stroke-width="2.0" opacity="0.26"/><line x1="800" y1="522" x2="-1011.3511298741967" y2="-114.71585837284658" stroke="#e50914" stroke-width="5.0" opacity="0.17"/><line x1="800" y1="522" x2="-781.0692691221991" y2="-567.320873864719" stroke="#e50914" stroke-width="8.4" opacity="0.31"/><line x1="800" y1="522" x2="-433.63908207327745" y2="-949.2357442576636" stroke="#e50914" stroke-width="6.8" opacity="0.15"/><line x1="800" y1="522" x2="53.868880951348274" y2="-1247.0925225061596" stroke="#e50914" stroke-width="3.3" opacity="0.16"/><line x1="800" y1="522" x2="577.1350180818495" y2="-1385.0215520110469" stroke="#e50914" stroke-width="7.4" opacity="0.28"/><line x1="800" y1="522" x2="1112.8311441133671" y2="-1372.3433361649945" stroke="#e50914" stroke-width="2.4" opacity="0.34"/><line x1="800" y1="522" x2="1713.5214794665399" y2="-1166.7505755893212" stroke="#e50914" stroke-width="3.6" opacity="0.23"/><line x1="800" y1="522" x2="2099.07009859088" y2="-891.7952040331304" stroke="#e50914" stroke-width="3.7" opacity="0.30"/><line x1="800" y1="522" x2="2457.0518379296627" y2="-447.83462838461594" stroke="#e50914" stroke-width="3.5" opacity="0.12"/><line x1="800" y1="522" x2="2667.355315622152" y2="75.47550434752907" stroke="#e50914" stroke-width="2.2" opacity="0.15"/><circle cx="800" cy="522" r="388.8" fill="#e50914" opacity="0.25" filter="url(#blur)"/><circle cx="800" cy="522" r="216" fill="#e50914"/><rect x="0" y="684" width="1600" height="216" fill="#070506"/><rect x="1057" y="530" width="199" height="172" fill="#0b0708"/><rect x="1005" y="542" width="183" height="160" fill="#0b0708"/><rect x="1066" y="632" width="149" height="70" fill="#0b0708"/><rect x="880" y="604" width="141" height="98" fill="#0b0708"/><rect x="953" y="552" width="128" height="150" fill="#0b0708"/><rect x="1413" y="600" width="193" height="102" fill="#0b0708"/><rect x="1528" y="576" width="87" height="126" fill="#0b0708"/><rect x="1359" y="606" width="175" height="96" fill="#0b0708"/><rect x="324" y="587" width="90" height="115" fill="#0b0708"/>
+<rect width="1600" height="900" fill="url(#fade)"/>
+<rect width="1600" height="900" filter="url(#grain)" opacity="0.55" style="mix-blend-mode:overlay"/>
+</svg>
